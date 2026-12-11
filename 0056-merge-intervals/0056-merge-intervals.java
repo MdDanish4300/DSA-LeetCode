@@ -1,7 +1,5 @@
 import java.util.*;
-
 class Solution {
-
     public int[][] merge(int[][] intervals) {
 
         // Step 1: Sort intervals by starting point
