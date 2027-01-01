@@ -1,24 +1,36 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        Arrays.sort(nums);
 
-        int n = nums.length;
-        int count = 1;
+        // Stores the current majority candidate
+        int candidate = 0;
 
-        for(int i=1; i < n; i++) {
+        // Tracks the voting balance of the candidate
+        int count = 0;
 
-            if (nums[i] == nums[i - 1]) {
-                count++;
+        // Traverse the array
+        for (int i = 0; i < nums.length; i++) {
 
-            } else {
-                count = 1;
+            // If count becomes 0, select the current element
+            // as the new candidate
+            if (count == 0) {
+                candidate = nums[i];
             }
 
-            if (count > n / 2) {
-                return nums[i];
+            // If the current element matches the candidate,
+            // increase its voting count
+            if (nums[i] == candidate) {
+                count++;
+            }
+
+            // If the current element is different,
+            // decrease the voting count (cancel one vote)
+            else {
+                count--;
             }
         }
 
-        return nums[0];
+        // Return the final candidate
+        // Assumes a majority element is guaranteed to exist
+        return candidate;
     }
 }
