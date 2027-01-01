@@ -31,6 +31,7 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 | [0088-merge-sorted-array](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0283-move-zeroes) |
@@ -49,6 +50,7 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 | [0076-minimum-window-substring](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0383-ransom-note) |
@@ -88,6 +90,7 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 | [0056-merge-intervals](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Sliding Window
@@ -133,6 +136,7 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/1189-maximum-number-of-balloons) |
@@ -169,6 +173,7 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -178,4 +183,8 @@ This repository contains my **Java** solutions to LeetCode problems. I'm solving
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MdDanish4300/DSA-LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
